@@ -4,7 +4,11 @@
 
 あなたの名前を入力して、診断するボタンをおしてください。
 
+
+## ゲームへのリンク
+
 [こちらのリンクから遊べます](https://kawasakinwwolf.github.io/assessment/assessment.html)
+
 
 ## 診断結果
 
